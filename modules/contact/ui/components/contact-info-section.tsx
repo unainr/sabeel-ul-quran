@@ -9,8 +9,8 @@ const contactInfo = [
     id: 1,
     icon: Phone,
     title: "Phone",
-    details: ["+44 7853 148468"],
-    link: "tel:+447853148468",
+    details: ["+92 3072871431"],
+    link: "tel:+92 3072871431",
   },
   {
     id: 2,
